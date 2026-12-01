@@ -1,16 +1,17 @@
 {
-  "versione": "2.16",
-  "data": "25/11/2026",
-  "installer": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.16/ToxPro_Setup_2.16.exe",
-  "scarica": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.16/ToxPro_Setup_2.16.exe",
+  "versione": "2.17",
+  "data": "26/11/2026",
+  "installer": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.17/ToxPro_Setup_2.17.exe",
+  "scarica": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.17/ToxPro_Setup_2.17.exe",
   "note": [
-    "Finestra «Intestazione del referto»: i pulsanti SALVA, Annulla e Ripristina originale stanno in una barra fissa in basso e restano sempre visibili. L'anteprima del logo ha un'altezza fissa, così scegliendo un'immagine (anche quadrata o alta) la finestra non cambia più misura."
+    "Apertura della finestra principale più pulita: quando si fa doppio clic sull'icona, o quando la si riapre dopo averla ridotta a icona, la finestra compare solo quando è già disegnata del tutto. Non si vedono più per un attimo i pulsanti neri o che si spostano.",
+    "Pagina del telefono: i campi Azienda e Mansione hanno una freccia ▾ e, appena li si tocca, mostrano l'elenco delle aziende ricordate e delle mansioni; scrivendo, l'elenco si restringe. Prima su iPhone il menu delle mansioni non si apriva. Sparita anche la scritta rossa «Collegamento non valido» che compariva all'apertura anche se l'invio funzionava: ora un avviso compare solo se il telefono davvero non raggiunge il computer."
   ],
   "assistenza": {
     "distributore": "Egida Software",
     "email": "egidasoftware@gmail.com"
   },
-  "sha256_installer": "288ec5e37ba7f21573d4ba2f807fa3adf5620cb47d02f04afd6c4614681cd548",
-  "sha256": "288ec5e37ba7f21573d4ba2f807fa3adf5620cb47d02f04afd6c4614681cd548",
-  "firma": "08rg+/tmM5G4gJ4QlzqUyw/CICOMDyLk/EsRmuu0IM/QomONHogXQH4gfeMl7+gkJAlUlmJKwspvnI2NmkeYCQ=="
+  "sha256_installer": "570072b5902b7f71a19ee133dd5fa6c7ab0ce231fd92b8850d990fdb54c0363a",
+  "sha256": "570072b5902b7f71a19ee133dd5fa6c7ab0ce231fd92b8850d990fdb54c0363a",
+  "firma": "mYWf1tTVcufW80Qe4W0+pFSIzyqU9h8yn7bgR/bfyoleOdfuPc+FE4AGPdN3hLuRHuqP185vcktvYVwsIG0hCA=="
 }
