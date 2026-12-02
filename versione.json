@@ -1,17 +1,19 @@
 {
-  "versione": "2.17",
-  "data": "26/11/2026",
-  "installer": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.17/ToxPro_Setup_2.17.exe",
-  "scarica": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.17/ToxPro_Setup_2.17.exe",
+  "versione": "2.18",
+  "data": "02/12/2026",
+  "installer": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.18/ToxPro_Setup_2.18.exe",
+  "scarica": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.18/ToxPro_Setup_2.18.exe",
   "note": [
-    "Apertura della finestra principale più pulita: quando si fa doppio clic sull'icona, o quando la si riapre dopo averla ridotta a icona, la finestra compare solo quando è già disegnata del tutto. Non si vedono più per un attimo i pulsanti neri o che si spostano.",
-    "Pagina del telefono: i campi Azienda e Mansione hanno una freccia ▾ e, appena li si tocca, mostrano l'elenco delle aziende ricordate e delle mansioni; scrivendo, l'elenco si restringe. Prima su iPhone il menu delle mansioni non si apriva. Sparita anche la scritta rossa «Collegamento non valido» che compariva all'apertura anche se l'invio funzionava: ora un avviso compare solo se il telefono davvero non raggiunge il computer."
+    "Impostazioni > Dati: elenco dei lavoratori con ricerca, si può cancellarne uno solo.",
+    "Nuovo pulsante Impostazioni > Dati > Aziende: ricerca, correzione del nome con doppio clic, cancella, importa da Excel.",
+    "Tema scuro in blu notte, senza angolini bianchi sui pulsanti.",
+    "Telefono: «Aggiungi alla Home» crea l'icona ToxPro, che si apre senza QR (indirizzo fisso toxpro.local; se non funziona, il solito QR). Nuovo pulsante «Scollega tutti i telefoni»."
   ],
   "assistenza": {
     "distributore": "Egida Software",
     "email": "egidasoftware@gmail.com"
   },
-  "sha256_installer": "570072b5902b7f71a19ee133dd5fa6c7ab0ce231fd92b8850d990fdb54c0363a",
-  "sha256": "570072b5902b7f71a19ee133dd5fa6c7ab0ce231fd92b8850d990fdb54c0363a",
-  "firma": "mYWf1tTVcufW80Qe4W0+pFSIzyqU9h8yn7bgR/bfyoleOdfuPc+FE4AGPdN3hLuRHuqP185vcktvYVwsIG0hCA=="
+  "sha256_installer": "a2174a7843399b93e0543f55b24664230e1008974031e33f5fabe0fcd04ddb13",
+  "sha256": "a2174a7843399b93e0543f55b24664230e1008974031e33f5fabe0fcd04ddb13",
+  "firma": "Bl+QR0dIPXRVy+RqaTTrmG3gWSUrOLrvhTmQ7zF/be80pcLn3BKatzmJ7h43iPs0MHZdVaejhRKvAHTZXZcODw=="
 }
