@@ -1,19 +1,18 @@
 {
-  "versione": "2.18",
-  "data": "02/12/2026",
-  "installer": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.18/ToxPro_Setup_2.18.exe",
-  "scarica": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.18/ToxPro_Setup_2.18.exe",
+  "versione": "2.19",
+  "data": "05/12/2026",
+  "installer": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.19/ToxPro_Setup_2.19.exe",
+  "scarica": "https://github.com/sellamarco/toxpro-aggiornamenti/releases/download/v2.19/ToxPro_Setup_2.19.exe",
   "note": [
-    "Impostazioni > Dati: elenco dei lavoratori con ricerca, si può cancellarne uno solo.",
-    "Nuovo pulsante Impostazioni > Dati > Aziende: ricerca, correzione del nome con doppio clic, cancella, importa da Excel.",
-    "Tema scuro in blu notte, senza angolini bianchi sui pulsanti.",
-    "Telefono: «Aggiungi alla Home» crea l'icona ToxPro, che si apre senza QR (indirizzo fisso toxpro.local; se non funziona, il solito QR). Nuovo pulsante «Scollega tutti i telefoni»."
+    "Telefono: aprendo il QR la pagina passa da sola all'indirizzo fisso e apre la guida, con una freccia che indica il pulsante da toccare per «Aggiungi alla Home». Se il computer non risponde compare l'avviso con cosa fare (aprire ToxPro, stessa rete Wi-Fi).",
+    "Email d'ordine più cordiale e personale (saluto, poche righe, firma dello studio), così finisce meno spesso nello spam del referente commerciale.",
+    "Info: nuovo pulsante «Manuale utente» che scarica il manuale in PDF sempre aggiornato all'ultima versione."
   ],
   "assistenza": {
     "distributore": "Egida Software",
     "email": "egidasoftware@gmail.com"
   },
-  "sha256_installer": "a2174a7843399b93e0543f55b24664230e1008974031e33f5fabe0fcd04ddb13",
-  "sha256": "a2174a7843399b93e0543f55b24664230e1008974031e33f5fabe0fcd04ddb13",
-  "firma": "Bl+QR0dIPXRVy+RqaTTrmG3gWSUrOLrvhTmQ7zF/be80pcLn3BKatzmJ7h43iPs0MHZdVaejhRKvAHTZXZcODw=="
+  "sha256_installer": "95d1e2858c5325f276bd058278471f2f1881abc936e71c42af8c1467f8cf7e58",
+  "sha256": "95d1e2858c5325f276bd058278471f2f1881abc936e71c42af8c1467f8cf7e58",
+  "firma": "6/tZ0GrKwkPvsRJB9ITxGnv3EeMRGGFfprXzn32/EvUAh9HZwixos8tFCLKFKoaRh5w7pI0BxqIjtb3PCgzBCA=="
 }
